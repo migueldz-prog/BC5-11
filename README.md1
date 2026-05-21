@@ -1,0 +1,11 @@
+BC5-11 - Formulario con GridPane y validación
+
+Se abre una ventana con un formulario de registro con validacion de campos vacios.
+
+Creo varios campos para rellenar datos usando labels y TextFields, y les coloco usando un GridPane
+Despues creo un boton que tendra un setOnAction que validara si los campos estan vacios usando getText().isEmpty()
+para mostrar un mensaje pidiendo que sean completados si no lo estan. Y otro mensaje diciendo que esta bien completado si
+si lo esta. 
+Se muestra todo en la scene creada para la ventana asignada
+
+
